@@ -3,12 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Thilina Dilshan | System Administration &amp; Web Development Portfolio</title>
-<meta name="description" content="Explore Thilina Dilshan's portfolio: system administration, Linux, networking, web development, and Python and React projects. Information Systems student in Sri Lanka.">
+<title>Thilina Dilshan | System Administration &amp; IT Support Portfolio</title>
+<meta name="description" content="Explore Thilina Dilshan's portfolio: system administration, IT support, Linux, networking, troubleshooting, and Python and React projects. Information Systems student in Sri Lanka.">
 <link rel="canonical" href="https://thilinadilshan22.me/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Thilina Dilshan | System Administration &amp; Web Development Portfolio">
-<meta property="og:description" content="Explore Thilina Dilshan's system administration, web development, and software projects.">
+<meta property="og:title" content="Thilina Dilshan | System Administration &amp; IT Support Portfolio">
+<meta property="og:description" content="Explore Thilina Dilshan's system administration, IT support, and software projects.">
 <meta property="og:url" content="https://thilinadilshan22.me/">
 <meta property="og:image" content="https://thilinadilshan22.me/images/profile.webp">
 <meta property="og:image:alt" content="Portrait of Thilina Dilshan">
@@ -17,7 +17,6 @@
 <style>
 :root{--bg:#fff;--bg2:#f4f8fa;--text:#14202b;--text2:#41505e;--card:#fff;--line:#e2e8ee;--accent:#0b7a96;--g1:#0891b2;--g2:#1e40af;--g3:#581c87;--tag:#e6f6f9;--tagt:#0b6177;--head:rgba(8,145,178,.96);
 --mono:'Fira Code',ui-monospace,monospace;--sans:'Inter',system-ui,sans-serif;padding-top:env(safe-area-inset-top,0px)}
-:root:not([data-theme="light"]){}
 [data-theme="dark"]{--bg:#1a2332;--bg2:#202c40;--text:#f1f5f9;--text2:#cbd5e1;--card:#23334d;--line:#334155;--accent:#5cc8e6;--tag:#1a2a42;--tagt:#7fd6ee;--head:rgba(26,35,50,.96);--g1:#6366f1;--g2:#3b82f6;--g3:#1a2332}
 @media(prefers-color-scheme:dark){:root:not([data-theme="light"]):not([data-theme="dark"]){color-scheme:dark}}
 *{margin:0;padding:0;box-sizing:border-box}
@@ -49,10 +48,10 @@ header{position:fixed;top:0;left:0;right:0;z-index:20;background:var(--head);bac
 .btn:hover{transform:translateY(-2px);background:rgba(255,255,255,.14)}
 .btn.p{background:#fff;color:#0b4a73;border-color:#fff}.btn.p:hover{background:#e9fbf7}
 .term{background:#0f1724;border-radius:14px;box-shadow:0 24px 60px rgba(0,0,0,.4);overflow:hidden}
-.bar{display:flex;gap:7px;padding:11px 14px;background:#182235}.bar i{width:11px;height:11px;border-radius:50%;background:#51607a}
+.bar{display:flex;gap:7px;padding:11px 14px;background:#182235}.bar i{width:11px;height:11px;border-radius:50%;background:#51607a}.bar i:nth-child(1){background:#27c93f}.bar i:nth-child(2){background:#ffbd2e}.bar i:nth-child(3){background:#ff5f56}
 #term{margin:0;padding:20px;min-height:15.5rem;font:500 .92rem/1.75 var(--mono);color:#d5deef;white-space:pre-wrap}
-#term b{color:#5cc8e6;font-weight:500}#term .c{display:inline-block;width:.6ch;background:#5cc8e6;animation:bl 1s steps(1) infinite}
-@keyframes bl{50%{opacity:0}}
+#term b{color:#5cc8e6;font-weight:500}#term .ln{display:inline-block;animation:tline .45s ease both}#term .c{display:inline-block;width:.6ch;background:#5cc8e6;animation:bl 1s steps(1) infinite}
+@keyframes bl{50%{opacity:0}}@keyframes tline{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
 section.s{padding:96px 0}.alt{background:var(--bg2)}
 h2{font:800 clamp(1.8rem,4vw,2.5rem)/1.1 var(--sans);letter-spacing:-.025em;margin-bottom:12px}
 .lead{color:var(--text2);max-width:60ch;margin-bottom:44px}
@@ -121,7 +120,7 @@ footer{padding:48px 0 32px;color:rgba(255,255,255,.9);font-size:.9rem;background
 .sysb{padding:18px 22px 22px;font:500 .9rem/1.9 var(--mono)}.sysb b{color:#5cc8e6}.cm{color:#6f7f99}
 .sysb ul{list-style:none;margin:8px 0 10px}.sysb li{display:flex;align-items:center;gap:12px}
 .sysb .dot{width:8px;height:8px;border-radius:50%;background:#f5b942;animation:pu 2.2s ease-in-out infinite}
-.sysb li:nth-child(2) .dot{animation-delay:.3s}.sysb li:nth-child(3) .dot{animation-delay:.6s}.sysb li:nth-child(4) .dot{animation-delay:.9s}
+.sysb li:nth-child(2) .dot{animation-delay:.3s}.sysb li:nth-child(3) .dot{animation-delay:.6s}.sysb li:nth-child(4) .dot{animation-delay:.9s}.sysb li:nth-child(5) .dot{animation-delay:1.2s}.sysb li:nth-child(6) .dot{animation-delay:1.5s}
 .sysb em{margin-left:auto;font-style:normal;color:#f5b942;font-size:.78rem}
 @keyframes pu{50%{opacity:.3}}
 .grp{display:grid;grid-template-columns:110px 1fr;gap:16px;padding:22px 0;border-top:1px solid var(--line)}
@@ -180,11 +179,11 @@ button.tag[aria-pressed="true"]{background:linear-gradient(90deg,#0891b2,#1e40af
 <section id="home" class="hero"><div class="wrap">
 <div>
 <h1>Thilina Dilshan</h1>
-<p class="sub">Aspiring system administrator</p>
-<p class="in">BSc (Hons) Information Systems student at Sabaragamuwa University of Sri Lanka. I work with Linux, servers and networking, and build Python and React projects along the way.</p>
-<div class="btns"><a class="btn p" href="#projects">View projects</a><a class="btn" href="#contact">Contact me</a><a class="btn" href="#cv">View my CV</a></div>
+<p class="sub">System Administration &middot; IT Support</p>
+<p class="in">BSc (Hons) Information Systems student at Sabaragamuwa University of Sri Lanka. Focused on Linux, servers, networking and hands-on IT support &mdash; from troubleshooting hardware and software to building Python and React tools.</p>
+<div class="btns"><a class="btn p" href="#projects">View projects</a><a class="btn" href="#contact">Contact me</a><a class="btn" href="#cv">View CVs</a></div>
 </div>
-<div class="term" role="img" aria-label="Terminal: thilina-dilshan, Information Systems student, skills linux bash python react networking"><div class="bar"><i></i><i></i><i></i></div><pre id="term" aria-hidden="true"></pre></div>
+<div class="term" role="img" aria-label="Terminal: thilina-dilshan, Information Systems student, system administration and IT support, focus linux servers networking troubleshooting helpdesk hardware"><div class="bar"><i></i><i></i><i></i></div><pre id="term" aria-hidden="true"></pre></div>
 </div></section>
 
 <section id="about" class="s"><div class="wrap about">
@@ -200,9 +199,9 @@ button.tag[aria-pressed="true"]{background:linear-gradient(90deg,#0891b2,#1e40af
 </div>
 <div class="fi">
 <h2>About me</h2>
-<p>I'm studying BSc (Hons) Information Systems at Sabaragamuwa University of Sri Lanka. I like keeping infrastructure running smoothly: Linux, servers, networking and automation with Bash and Python.</p>
+<p>I'm studying BSc (Hons) Information Systems at Sabaragamuwa University of Sri Lanka. I enjoy keeping systems and users running smoothly &mdash; Linux, servers, networking, hardware and software troubleshooting, and automation with Bash and Python.</p>
 <p>I also build web projects with React and design interfaces in Figma, so I can take an idea from a screen to a working system.</p>
-<ul class="facts"><li>Currently learning Linux, Python, React and Node.js</li><li>Open to collaborating on system, automation and web projects</li><li>Ask me about Linux, system administration, Python, React and UI design</li></ul>
+<ul class="facts"><li>Currently building skills in Linux, IT support, networking and Python</li><li>Open to system administration, IT support and web opportunities</li><li>Ask me about troubleshooting, Linux, networking, Python, React and UI design</li></ul>
 </div></div></section>
 
 <section id="cv" class="s alt">
@@ -268,15 +267,15 @@ button.tag[aria-pressed="true"]{background:linear-gradient(90deg,#0891b2,#1e40af
 <div class="sk2 fi">
 <div class="sysp"><div class="bar"><i></i><i></i><i></i></div><div class="sysb">
 <p class="cm"># my main focus</p><p><b>$</b> systemctl status learning</p>
-<ul><li><span class="dot"></span>linux<em>learning</em></li><li><span class="dot"></span>bash<em>learning</em></li><li><span class="dot"></span>servers<em>learning</em></li><li><span class="dot"></span>networking<em>learning</em></li></ul>
+<ul><li><span class="dot"></span>linux<em>learning</em></li><li><span class="dot"></span>bash<em>learning</em></li><li><span class="dot"></span>servers<em>learning</em></li><li><span class="dot"></span>networking<em>learning</em></li><li><span class="dot"></span>troubleshooting<em>active</em></li><li><span class="dot"></span>it-support<em>active</em></li></ul>
 <p class="cm"># tools I have built with are on the right</p></div></div>
 <div class="stk">
 <div class="grp"><h3>Languages</h3><div class="tags">
 <button class="tag" aria-pressed="false" data-p="shadow">Python</button><button class="tag" aria-pressed="false" data-p="vehicle">Java</button><button class="tag" aria-pressed="false" data-p="gem vehicle music next">JavaScript</button><span class="tag">PHP</span></div></div>
 <div class="grp"><h3>Web</h3><div class="tags">
-<button class="tag" aria-pressed="false" data-p="vehicle gem music">React</button><button class="tag" aria-pressed="false" data-p="gem">Vite</button><button class="tag" aria-pressed="false" data-p="gem">Tailwind</button><button class="tag" aria-pressed="false" data-p="shadow">FastAPI</button><button class="tag" aria-pressed="false" data-p="vehicle">Spring Boot</button><button class="tag" aria-pressed="false" data-p="next">HTML &amp; CSS</button><span class="tag l">Node.js</span></div></div>
+<button class="tag" aria-pressed="false" data-p="ayurflow vehicle gem music">React</button><button class="tag" aria-pressed="false" data-p="gem">Vite</button><button class="tag" aria-pressed="false" data-p="gem">Tailwind</button><button class="tag" aria-pressed="false" data-p="shadow">FastAPI</button><button class="tag" aria-pressed="false" data-p="vehicle">Spring Boot</button><button class="tag" aria-pressed="false" data-p="next">HTML &amp; CSS</button><span class="tag l">Node.js</span></div></div>
 <div class="grp"><h3>Data &amp; tools</h3><div class="tags">
-<button class="tag" aria-pressed="false" data-p="shadow">ChromaDB</button><button class="tag" aria-pressed="false" data-p="shadow vehicle gem music next">Git &amp; GitHub</button><span class="tag">MySQL</span><span class="tag">Jira</span><span class="tag">Figma</span></div></div>
+<button class="tag" aria-pressed="false" data-p="shadow">ChromaDB</button><button class="tag" aria-pressed="false" data-p="shadow ayurflow vehicle gem music next">Git &amp; GitHub</button><span class="tag">MySQL</span><span class="tag">Jira</span><span class="tag">Figma</span></div></div>
 </div></div>
 <p id="so" role="status"></p>
 </div></section>
@@ -290,10 +289,15 @@ button.tag[aria-pressed="true"]{background:linear-gradient(90deg,#0891b2,#1e40af
 <div class="tags"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">Gemini</span><span class="tag">Groq</span><span class="tag">ChromaDB</span><span class="tag">Chrome extension</span></div>
 <div class="lk"><a href="https://github.com/thimira20011/ShadowSense-2026-Aurora.git">View code</a><a href="https://github.com/thimira20011/ShadowSense-2026-Aurora#readme">Documentation</a></div></div></article>
 
+<article data-id="ayurflow" class="proj fi"><img src="images/ayurflow.jpg" alt="AyurFlow staff workspace overview showing daily sessions, arrivals and treatment rooms" loading="lazy"><div class="pb"><h3>AyurFlow clinic management system</h3>
+<p>Single-clinic Ayurvedic care workspace for patient registration, treatment scheduling, consultations, inventory and billing.</p>
+<div class="tags"><span class="tag">Go</span><span class="tag">Next.js</span><span class="tag">TypeScript</span><span class="tag">REST API</span></div>
+<div class="lk"><a href="https://github.com/thimira20011/AyurFlow.git">View code</a></div></div></article>
+
 <article data-id="vehicle" class="proj fi"><img src="images/v-mas-fleet.webp" alt="V-Mas fleet dashboard with fuel cost trend and alerts" loading="lazy"><div class="pb"><h3>V-Mas vehicle management system</h3>
 <p>Fleet control dashboard with live location tracking, service logs, driver management and fuel analysis.</p>
 <div class="tags"><span class="tag">React</span><span class="tag">Spring Boot</span><span class="tag">REST API</span></div>
-<div class="lk"><a href="https://github.com/Thilinadilshan22/Vehicle-Management-System.git">View code</a><a href="https://thilinadilshan22.github.io/Vehicle-Management-System/">Live demo</a></div></div></article>
+<div class="lk"><a href="https://github.com/RavinduWanasinghe0524/V---Mas.git">View code</a></div></div></article>
 
 <article data-id="gem" class="proj fi"><img src="images/galagama-gems.webp" alt="Galagama Gem and Jewellery website hero" loading="lazy"><div class="pb"><h3>Galagama Gem &amp; Jewellery platform</h3>
 <p>Animated, responsive business site with custom jewellery design, a marketplace and validated forms.</p>
@@ -312,7 +316,7 @@ button.tag[aria-pressed="true"]{background:linear-gradient(90deg,#0891b2,#1e40af
 </div></div></section>
 
 <section id="contact" class="s alt"><div class="wrap ct">
-<div class="fi"><h2>Get in touch</h2><p class="lead" style="margin-bottom:22px">Open to collaborating on system, automation and web projects. Send a message and I'll reply by email.</p>
+<div class="fi"><h2>Get in touch</h2><p class="lead" style="margin-bottom:22px">Open to system administration, IT support, automation and web opportunities. Send a message and I'll reply by email.</p>
 <ul class="cl"><li><span class="ic" title="Email"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg><span class="sr">email</span></span><a href="mailto:thilinadilshan626@gmail.com">thilinadilshan626@gmail.com</a><button type="button" class="cp" data-c="thilinadilshan626@gmail.com">Copy</button></li>
 <li><span class="ic" title="Github"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg><span class="sr">github</span></span><a href="https://github.com/Thilinadilshan22">Thilinadilshan22</a></li>
 <li><span class="ic" title="Linkedin"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg><span class="sr">linkedin</span></span><a href="https://www.linkedin.com/in/thilina-dilshan-dasanayaka-2310b9348/">Thilina Dilshan Dasanayaka</a></li>
@@ -335,7 +339,7 @@ button.tag[aria-pressed="true"]{background:linear-gradient(90deg,#0891b2,#1e40af
   <div class="ft-top">
     <div class="ft-brand">
       <a class="ft-logo" href="#home" aria-label="Thilina Dilshan - Home"><img src="images/logo.png" alt="til." class="ft-logo-img"></a>
-      <p class="ft-tagline">Aspiring system administrator &amp; developer</p>
+      <p class="ft-tagline">System administration, IT support &amp; development</p>
     </div>
     <div class="ft-nav-soc">
       <ul class="ft-links">
@@ -384,10 +388,10 @@ R.dataset.theme=th;
 document.getElementById('tt').onclick=()=>{th=R.dataset.theme==='dark'?'light':'dark';R.dataset.theme=th;try{localStorage.setItem('theme',th)}catch(e){}};
 document.getElementById('yr').textContent=new Date().getFullYear();
 /* terminal */
-const L=[['$ whoami','thilina-dilshan'],['$ cat role.txt','Information Systems student\naspiring system administrator'],['$ ls skills/','linux  bash  python  react\nnetworking  fastapi'],['$ uptime','learning, building, shipping']];
-const T=document.getElementById('term');
-const rd=(d,t='')=>{T.innerHTML=d.map(([c,o])=>`<b>${c}</b>\n${o}\n`).join('')+(t?`<b>${t}</b>`:'')+`<span class="c">&nbsp;</span>`};
-(async()=>{if(rm){rd(L);return}const d=[];for(const [c,o] of L){for(let i=1;i<=c.length;i++){rd(d,c.slice(0,i));await new Promise(r=>setTimeout(r,42))}await new Promise(r=>setTimeout(r,220));d.push([c,o]);rd(d);await new Promise(r=>setTimeout(r,420))}})();
+const L=[['$ whoami','thilina-dilshan'],['$ cat role.txt','Information Systems student\nsystem administration & IT support'],['$ ls focus/','linux  servers  networking\ntroubleshooting  helpdesk  hardware'],['$ uptime','keeping systems up & users unstuck']];
+const T=document.getElementById('term'),sl=ms=>new Promise(r=>setTimeout(r,ms));
+const rdAll=()=>{T.innerHTML=L.map(([c,o])=>`<b>${c}</b>\n${o}\n`).join('')+'<span class="c">&nbsp;</span>'};
+(async()=>{if(rm){rdAll();return}T.textContent='';const cur=document.createElement('span');cur.className='c';cur.innerHTML='&nbsp;';T.appendChild(cur);const put=n=>T.insertBefore(n,cur);await sl(450);for(const [c,o] of L){const cmd=document.createElement('b');put(cmd);for(let i=1;i<=c.length;i++){cmd.textContent=c.slice(0,i);await sl(85)}await sl(450);put(document.createTextNode('\n'));for(const ln of o.split('\n')){const s=document.createElement('span');s.className='ln';s.textContent=ln;put(s);put(document.createTextNode('\n'));await sl(300)}await sl(850)}})();
 /* spotlight */
 [document.querySelector('.hero'),document.getElementById('skills'),document.getElementById('contact')].forEach(H=>H.addEventListener('pointermove',e=>{const b=H.getBoundingClientRect();H.style.setProperty('--mx',e.clientX-b.left+'px');H.style.setProperty('--my',e.clientY-b.top+'px')}));
 /* reveal + scrollspy */
@@ -414,7 +418,7 @@ if(aboutCard){
   }
 }
 /* skills filter */
-const PN={shadow:'ShadowSense AI',vehicle:'V-Mas',gem:'Galagama Gems',music:'Music platform',next:'NextLevel site'};
+const PN={shadow:'ShadowSense AI',ayurflow:'AyurFlow',vehicle:'V-Mas',gem:'Galagama Gems',music:'Music platform',next:'NextLevel site'};
 const so=document.getElementById('so'),pj=document.querySelector('.pj'),tg=[...document.querySelectorAll('button.tag')];
 tg.forEach(b=>b.addEventListener('click',()=>{const on=b.getAttribute('aria-pressed')==='true';
 tg.forEach(x=>x.setAttribute('aria-pressed','false'));pj.classList.remove('f');pj.querySelectorAll('.proj').forEach(p=>p.classList.remove('hit'));so.textContent='';
